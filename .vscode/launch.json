@@ -1,0 +1,30 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run SFML App",
+            "type": "cppdbg",
+            "request": "launch",
+
+            "program": "${workspaceFolder}/build/main.exe",
+
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+
+            "environment": [
+                {
+                    "name": "PATH",
+                    "value": "../SFML-3.0.2/bin;../mingw64/bin;${env:PATH}"
+                }
+            ],
+
+            "externalConsole": true,
+
+            "MIMode": "gdb",
+            "miDebuggerPath": "${workspaceFolder}/../mingw64/bin/gdb.exe",
+
+            "preLaunchTask": "Build SFML Project"
+        }
+    ]
+}
